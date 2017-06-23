@@ -1,1 +1,1 @@
-1. [HTML Actions](/HTML Actions)
+1. [HTML Actions](htmlActions)
